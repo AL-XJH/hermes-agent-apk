@@ -5,7 +5,6 @@
 ## 下载
 
 - [Releases 页面](https://github.com/poisonhs/hermes-agent-apk/releases/tag/v1.0.0-zh-CN)
-- 直链：`https://github.com/poisonhs/hermes-agent-apk/releases/download/v1.0.0-zh-CN/Hermes-Agent_1.0.0_zh-CN.apk`
 - [strings_zh-CN.json](./strings_zh-CN.json) — 4606 条界面文案的中英对照字典
 
 ## 做了什么
