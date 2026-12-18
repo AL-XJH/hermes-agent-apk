@@ -1,4 +1,4 @@
-# Hermes Agent Android 汉化版
+# Hermes Agent Android 官方app汉化版
 
 `ai.nousresearch.hermes.mobile` 1.0.0 的简体中文化重打包版本。
 
