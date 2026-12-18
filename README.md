@@ -8,8 +8,6 @@
 - 直链：`https://github.com/poisonhs/hermes-agent-apk/releases/download/v1.0.0-zh-CN/Hermes-Agent_1.0.0_zh-CN.apk`
 - [strings_zh-CN.json](./strings_zh-CN.json) — 4606 条界面文案的中英对照字典
 
-APK 作为 Release 附件存放，不占用仓库体积。
-
 ## 做了什么
 
 1. 补全 `res/values-zh-rCN` 中缺失的 71 条字符串、80 条 plurals（应用自有文案原本没有中文资源）。
