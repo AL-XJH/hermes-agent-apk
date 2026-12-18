@@ -21,4 +21,3 @@
 - 文案为机器翻译 + 人工术语表统一，部分长句较生硬；可对照字典自行修订。
 - 因构建工具不支持 Android 17 属性，移除了 `voice_interaction_service.xml` 中的 `android:usesAssistStructureScreenContent`，助手读取屏幕内容的能力受影响。
 - 仅在 Android 12（API 32）及以上可用（原应用最低版本即 32）。
-- 未在真机上验证运行；如遇闪退请反馈。
